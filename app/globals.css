@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-paper text-ink antialiased;
+  overscroll-behavior-y: none;
+}
+
+/* Tunn ram, som en ruta på en näringsdeklaration */
+.frame {
+  @apply rounded-[2px] border border-line;
+}
+
+/* Kraftig ram, som näringsdeklarationens ytterkant */
+.frame-heavy {
+  @apply rounded-[2px] border-2 border-ink;
+}
